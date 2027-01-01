@@ -26,6 +26,7 @@ MARKS = [
 
 SECOND_TEXT = "做，决赛前交。"
 
+# 用户选了 B 版收据：评分 98/100，红笔 2 处。
 # The lesson, in one sentence: true of this person and of nobody else.
 # He says "交" and it means submit; he says "不要" and it means don't.
 # Two words are the decision; the screenshot says the rest for him.
